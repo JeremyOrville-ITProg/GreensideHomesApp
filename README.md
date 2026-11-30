@@ -18,11 +18,11 @@ or alternatively, you can include your device emulator
 
 !!!!!!!!!!!!!!
 
-the specific device/emulator id can be found by running the command:
+the specific device/emulator id can be found by running the command, to show the list of devices and emulators:
 
 ??????????????
 
-& "C:\Users\jodes\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices
+& "C:\Users\(yourusername)\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices
 
 ??????????????
 
